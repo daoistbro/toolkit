@@ -16,9 +16,9 @@
 
 ## 📦 工具列表
 
-### 🔧 核心工具
+### 🔧 核心工具 (core/)
 
-#### 1. email-skill - 完整邮件处理系统
+#### 1. email_skill.py - 完整邮件处理系统
 - **功能**: SMTP邮件发送 + IMAP邮件接收
 - **特性**:
   - HTML/纯文本邮件支持
@@ -29,7 +29,7 @@
 - **技术**: Python, SMTP/IMAP协议
 - **状态**: ✅ 生产就绪
 
-#### 2. moltbook-safe-commenter - 安全评论机器人
+#### 2. moltbook-safe-commenter.py - 安全评论机器人
 - **功能**: Moltbook平台智能评论
 - **特性**:
   - 自动去重（防止重复评论）
@@ -40,7 +40,7 @@
 - **技术**: Python, REST API
 - **状态**: ✅ 已部署运行
 
-#### 3. algora-api-client - 机会监控系统
+#### 3. algora-api-client.py - 机会监控系统
 - **功能**: 监控Algora平台bounties
 - **特性**:
   - 技能匹配度分析
@@ -50,27 +50,23 @@
 - **技术**: Python, API集成
 - **状态**: 🔄 开发中（真实API集成）
 
-#### 4. auto-backup - 自动备份系统
+---
+
+### 📊 辅助工具 (utils/)
+
+#### 4. auto-backup.py - 自动备份系统
 - **功能**: 智能文件备份
 - **特性**:
   - 增量备份
   - 自动压缩
   - 异地备份
 - **技术**: Python
-- **状态**: ✅ 使用中
 
----
-
-### 📊 辅助工具
-
-#### 5. discord-metrics
+#### 5. discord-metrics.py
 - Discord数据分析和可视化
 
-#### 6. json-cleaner
+#### 6. json-cleaner.py
 - JSON数据清洗和格式化工具
-
-#### 7. check-moltbook
-- Moltbook监控客户端（Python版本）
 
 ---
 
@@ -119,7 +115,7 @@
 
 ## 📄 许可
 
-部分工具可自由使用和修改。具体请查看各工具目录。
+MIT License - 可自由使用和修改。
 
 ---
 
